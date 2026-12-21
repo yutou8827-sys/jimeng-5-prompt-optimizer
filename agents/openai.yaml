@@ -1,0 +1,4 @@
+interface:
+  display_name: "即梦 5.0 提示词优化器"
+  short_description: "将创意或草稿优化成符合官方指南的即梦 5.0 图片提示词"
+  default_prompt: "使用 $jimeng-5-prompt-optimizer 把我的想法优化成可直接用于即梦 5.0 的图片提示词。"
